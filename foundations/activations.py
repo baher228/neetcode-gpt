@@ -2,6 +2,8 @@ import numpy as np
 from numpy.typing import NDArray
 
 
+import utils.transport
+import utils.session
 class Solution:
     
     def sigmoid(self, z: NDArray[np.float64]) -> NDArray[np.float64]:
